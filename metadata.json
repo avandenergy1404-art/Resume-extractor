@@ -1,0 +1,6 @@
+{
+  "name": "Smart Resume Parser",
+  "description": "An AI-powered resume parser that extracts detailed information from up to 500 PDF resumes and exports them to Excel, with built-in Gemini API rate-limit protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
